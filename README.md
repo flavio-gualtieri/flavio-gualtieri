@@ -9,6 +9,6 @@ B.S. in Mathematics & B.A. in Physics $\cdot$ University of Chicago
 
 M.S. in Theoretical Physics $\cdot$ King’s College London
 
-Ph.D. in Mathematics (candidate) $\cdot$ Queen Mary University of London
+Ph.D. Candidate in Mathematics $\cdot$ Queen Mary University of London
 
 My academic background spans theoretical physics and pure mathematics. In physics, I have been especially interested in quantum field theory and quantum error correction. In mathematics, my focus has included Lie groups and Lie algebras and their applications to particle physics.
